@@ -1,0 +1,2 @@
+jsPsych and @jspsych plugins: MIT License (c) Joshua de Leeuw and contributors, https://www.jspsych.org
+Papa Parse: MIT License, https://www.papaparse.com

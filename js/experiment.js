@@ -160,7 +160,7 @@ async function startExperiment(lang) {
         jatos.submitResultData(JSON.stringify(payload)).then(() => finish('jatos')).catch(() => { downloadAll(jsPsych, out, pid); finish('jatos_failed_local'); });
       } else if (CONFIG.SAVE_URL) {
         window.__saveMode = 'sheets';
-        postWithRetry({token: CONFIG.SAVE_TOKEN, pid, ...payload}, 3)
+        postWithRetry({pid, ...payload}, 3)
           .then(() => finish('sheets'))
           .catch((e) => { console.error(e); window.__saveMode = 'sheets_failed';
             try { localStorage.setItem('xai_unsent_' + pid, JSON.stringify(payload)); } catch (_) {}

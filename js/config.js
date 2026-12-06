@@ -12,7 +12,6 @@ const CONFIG = {
   ATTENTION_CHECK_BLOCK: 2,            // which block (1-3) contains the attention check
   SITE_ID: 'UNJ',                      // set to partner code (e.g. 'BD') when deploying at partner site
   // Google Apps Script web app URL (see apps_script/PANDUAN.md). Leave empty for local mode (CSV download).
-  SAVE_URL: '',
-  SAVE_TOKEN: 'ganti-dengan-kode-rahasia',   // must equal TOKEN in apps_script/Code.gs
+  SAVE_URL: 'https://script.google.com/macros/s/AKfycbyQevFevxjbnenKzBRKQbFsjjD6fhxvBTqzuMrfHBtHXOEMBKvB1kxUt1qKW9xghWUC/exec',
   PREVIEW: false,                      // true = preview build: nothing saved, summary shown at end
 };

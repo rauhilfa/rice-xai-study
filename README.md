@@ -34,7 +34,7 @@ reference/          foto contoh gejala: "Bacterial Blight.jpg", "Brown Spot.jpg"
 Untuk pembagian kelompok yang seimbang, sebar 6 tautan berbeda (`group=G1` s.d. `G6`) secara bergiliran.
 
 ## Hosting untuk pengumpulan data
-- **GitHub Pages + Google Sheets (disarankan, gratis):** taruh folder ini di repositori GitHub publik, aktifkan Settings → Pages (branch `main`, folder root). Pasang penerima data dengan `apps_script/Code.gs` (panduan di `apps_script/PANDUAN.md`), lalu isi `SAVE_URL` dan `SAVE_TOKEN` di `js/config.js`. Tautan peserta: `https://<akun>.github.io/<repo>/?group=G1` s.d. `G6`.
+- **GitHub Pages + Google Sheets (disarankan, gratis):** taruh folder ini di repositori GitHub publik, aktifkan Settings → Pages (branch `main`, folder root). Pasang penerima data dengan `apps_script/Code.gs` (panduan di `apps_script/PANDUAN.md`), lalu isi `SAVE_URL` di `js/config.js`. Tautan peserta: `https://<akun>.github.io/<repo>/?group=G1` s.d. `G6`.
 - **JATOS (disarankan):** buat study baru, upload seluruh folder sebagai komponen (`index.html`). Aplikasi otomatis mendeteksi JATOS dan mengirim data (raw + tabel ringkasan) ke server. Bisa di server UNJ sendiri, atau layanan JATOS gratis untuk peneliti seperti MindProbe (cek syarat dan lokasi servernya untuk kebutuhan etik).
 - **Uji pilot tatap muka:** cukup jalankan lokal di laptop; file CSV tersimpan di folder Download.
 

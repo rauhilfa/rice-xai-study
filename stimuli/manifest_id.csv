@@ -1,0 +1,111 @@
+stim_id,set,condition,lang,file,raw_file,true,ai_pred,ai_conf,ai_correct,explanation_text
+A01,A,K1,id,A01_K1_id.jpg,A01_raw.jpg,Bacterial Blight,Brown Spot,0.608,False,
+A01,A,K2,id,A01_K2_id.jpg,A01_raw.jpg,Bacterial Blight,Brown Spot,0.608,False,
+A01,A,K3,id,A01_K3_id.jpg,A01_raw.jpg,Bacterial Blight,Brown Spot,0.608,False,AI melihat bercak bulat lonjong berwarna cokelat dengan tepi kekuningan di bagian bawah daun.
+A02,A,K1,id,A02_K1_id.jpg,A02_raw.jpg,Bacterial Blight,Bacterial Blight,0.453,True,
+A02,A,K2,id,A02_K2_id.jpg,A02_raw.jpg,Bacterial Blight,Bacterial Blight,0.453,True,
+A02,A,K3,id,A02_K3_id.jpg,A02_raw.jpg,Bacterial Blight,Bacterial Blight,0.453,True,AI melihat garis kuning keabuan yang memanjang dari tepi atau ujung daun di bagian atas kanan daun.
+A03,A,K1,id,A03_K1_id.jpg,A03_raw.jpg,Bacterial Blight,Bacterial Blight,0.524,True,
+A03,A,K2,id,A03_K2_id.jpg,A03_raw.jpg,Bacterial Blight,Bacterial Blight,0.524,True,
+A03,A,K3,id,A03_K3_id.jpg,A03_raw.jpg,Bacterial Blight,Bacterial Blight,0.524,True,AI melihat garis kuning keabuan yang memanjang dari tepi atau ujung daun di bagian bawah kanan daun.
+A04,A,K1,id,A04_K1_id.jpg,A04_raw.jpg,Brown Spot,Bacterial Blight,0.412,False,
+A04,A,K2,id,A04_K2_id.jpg,A04_raw.jpg,Brown Spot,Bacterial Blight,0.412,False,
+A04,A,K3,id,A04_K3_id.jpg,A04_raw.jpg,Brown Spot,Bacterial Blight,0.412,False,AI melihat garis kuning keabuan yang memanjang dari tepi atau ujung daun di bagian bawah kiri daun.
+A05,A,K1,id,A05_K1_id.jpg,A05_raw.jpg,Brown Spot,Brown Spot,0.666,True,
+A05,A,K2,id,A05_K2_id.jpg,A05_raw.jpg,Brown Spot,Brown Spot,0.666,True,
+A05,A,K3,id,A05_K3_id.jpg,A05_raw.jpg,Brown Spot,Brown Spot,0.666,True,AI melihat bercak bulat lonjong berwarna cokelat dengan tepi kekuningan di bagian kiri daun.
+A06,A,K1,id,A06_K1_id.jpg,A06_raw.jpg,Brown Spot,Brown Spot,0.463,True,
+A06,A,K2,id,A06_K2_id.jpg,A06_raw.jpg,Brown Spot,Brown Spot,0.463,True,
+A06,A,K3,id,A06_K3_id.jpg,A06_raw.jpg,Brown Spot,Brown Spot,0.463,True,AI melihat bercak bulat lonjong berwarna cokelat dengan tepi kekuningan di bagian tengah daun.
+A07,A,K1,id,A07_K1_id.jpg,A07_raw.jpg,Healthy,Bacterial Blight,0.561,False,
+A07,A,K2,id,A07_K2_id.jpg,A07_raw.jpg,Healthy,Bacterial Blight,0.561,False,
+A07,A,K3,id,A07_K3_id.jpg,A07_raw.jpg,Healthy,Bacterial Blight,0.561,False,AI melihat garis kuning keabuan yang memanjang dari tepi atau ujung daun di bagian bawah daun.
+A08,A,K1,id,A08_K1_id.jpg,A08_raw.jpg,Healthy,Healthy,0.511,True,
+A08,A,K2,id,A08_K2_id.jpg,A08_raw.jpg,Healthy,Healthy,0.511,True,
+A08,A,K3,id,A08_K3_id.jpg,A08_raw.jpg,Healthy,Healthy,0.511,True,AI melihat warna hijau merata tanpa bercak di bagian atas daun.
+A09,A,K1,id,A09_K1_id.jpg,A09_raw.jpg,Healthy,Healthy,0.632,True,
+A09,A,K2,id,A09_K2_id.jpg,A09_raw.jpg,Healthy,Healthy,0.632,True,
+A09,A,K3,id,A09_K3_id.jpg,A09_raw.jpg,Healthy,Healthy,0.632,True,AI melihat warna hijau merata tanpa bercak di bagian atas daun.
+A10,A,K1,id,A10_K1_id.jpg,A10_raw.jpg,Tungro,Tungro,0.428,True,
+A10,A,K2,id,A10_K2_id.jpg,A10_raw.jpg,Tungro,Tungro,0.428,True,
+A10,A,K3,id,A10_K3_id.jpg,A10_raw.jpg,Tungro,Tungro,0.428,True,AI melihat warna kuning hingga oranye yang dimulai dari ujung daun di bagian kanan daun.
+A11,A,K1,id,A11_K1_id.jpg,A11_raw.jpg,Tungro,Tungro,0.418,True,
+A11,A,K2,id,A11_K2_id.jpg,A11_raw.jpg,Tungro,Tungro,0.418,True,
+A11,A,K3,id,A11_K3_id.jpg,A11_raw.jpg,Tungro,Tungro,0.418,True,AI melihat warna kuning hingga oranye yang dimulai dari ujung daun di bagian atas daun.
+A12,A,K1,id,A12_K1_id.jpg,A12_raw.jpg,Tungro,Tungro,0.415,True,
+A12,A,K2,id,A12_K2_id.jpg,A12_raw.jpg,Tungro,Tungro,0.415,True,
+A12,A,K3,id,A12_K3_id.jpg,A12_raw.jpg,Tungro,Tungro,0.415,True,AI melihat warna kuning hingga oranye yang dimulai dari ujung daun di bagian kanan daun.
+B01,B,K1,id,B01_K1_id.jpg,B01_raw.jpg,Bacterial Blight,Tungro,0.494,False,
+B01,B,K2,id,B01_K2_id.jpg,B01_raw.jpg,Bacterial Blight,Tungro,0.494,False,
+B01,B,K3,id,B01_K3_id.jpg,B01_raw.jpg,Bacterial Blight,Tungro,0.494,False,AI melihat warna kuning hingga oranye yang dimulai dari ujung daun di bagian tengah daun.
+B02,B,K1,id,B02_K1_id.jpg,B02_raw.jpg,Bacterial Blight,Bacterial Blight,0.476,True,
+B02,B,K2,id,B02_K2_id.jpg,B02_raw.jpg,Bacterial Blight,Bacterial Blight,0.476,True,
+B02,B,K3,id,B02_K3_id.jpg,B02_raw.jpg,Bacterial Blight,Bacterial Blight,0.476,True,AI melihat garis kuning keabuan yang memanjang dari tepi atau ujung daun di bagian bawah daun.
+B03,B,K1,id,B03_K1_id.jpg,B03_raw.jpg,Bacterial Blight,Bacterial Blight,0.563,True,
+B03,B,K2,id,B03_K2_id.jpg,B03_raw.jpg,Bacterial Blight,Bacterial Blight,0.563,True,
+B03,B,K3,id,B03_K3_id.jpg,B03_raw.jpg,Bacterial Blight,Bacterial Blight,0.563,True,AI melihat garis kuning keabuan yang memanjang dari tepi atau ujung daun di bagian kiri daun.
+B04,B,K1,id,B04_K1_id.jpg,B04_raw.jpg,Brown Spot,Bacterial Blight,0.421,False,
+B04,B,K2,id,B04_K2_id.jpg,B04_raw.jpg,Brown Spot,Bacterial Blight,0.421,False,
+B04,B,K3,id,B04_K3_id.jpg,B04_raw.jpg,Brown Spot,Bacterial Blight,0.421,False,AI melihat garis kuning keabuan yang memanjang dari tepi atau ujung daun di bagian tengah daun.
+B05,B,K1,id,B05_K1_id.jpg,B05_raw.jpg,Brown Spot,Brown Spot,0.604,True,
+B05,B,K2,id,B05_K2_id.jpg,B05_raw.jpg,Brown Spot,Brown Spot,0.604,True,
+B05,B,K3,id,B05_K3_id.jpg,B05_raw.jpg,Brown Spot,Brown Spot,0.604,True,AI melihat bercak bulat lonjong berwarna cokelat dengan tepi kekuningan di bagian atas daun.
+B06,B,K1,id,B06_K1_id.jpg,B06_raw.jpg,Brown Spot,Brown Spot,0.514,True,
+B06,B,K2,id,B06_K2_id.jpg,B06_raw.jpg,Brown Spot,Brown Spot,0.514,True,
+B06,B,K3,id,B06_K3_id.jpg,B06_raw.jpg,Brown Spot,Brown Spot,0.514,True,AI melihat bercak bulat lonjong berwarna cokelat dengan tepi kekuningan di bagian bawah daun.
+B07,B,K1,id,B07_K1_id.jpg,B07_raw.jpg,Healthy,Healthy,0.453,True,
+B07,B,K2,id,B07_K2_id.jpg,B07_raw.jpg,Healthy,Healthy,0.453,True,
+B07,B,K3,id,B07_K3_id.jpg,B07_raw.jpg,Healthy,Healthy,0.453,True,AI melihat warna hijau merata tanpa bercak di bagian bawah kiri daun.
+B08,B,K1,id,B08_K1_id.jpg,B08_raw.jpg,Healthy,Healthy,0.527,True,
+B08,B,K2,id,B08_K2_id.jpg,B08_raw.jpg,Healthy,Healthy,0.527,True,
+B08,B,K3,id,B08_K3_id.jpg,B08_raw.jpg,Healthy,Healthy,0.527,True,AI melihat warna hijau merata tanpa bercak di bagian atas daun.
+B09,B,K1,id,B09_K1_id.jpg,B09_raw.jpg,Healthy,Healthy,0.584,True,
+B09,B,K2,id,B09_K2_id.jpg,B09_raw.jpg,Healthy,Healthy,0.584,True,
+B09,B,K3,id,B09_K3_id.jpg,B09_raw.jpg,Healthy,Healthy,0.584,True,AI melihat warna hijau merata tanpa bercak di bagian atas daun.
+B10,B,K1,id,B10_K1_id.jpg,B10_raw.jpg,Tungro,Bacterial Blight,0.707,False,
+B10,B,K2,id,B10_K2_id.jpg,B10_raw.jpg,Tungro,Bacterial Blight,0.707,False,
+B10,B,K3,id,B10_K3_id.jpg,B10_raw.jpg,Tungro,Bacterial Blight,0.707,False,AI melihat garis kuning keabuan yang memanjang dari tepi atau ujung daun di bagian bawah daun.
+B11,B,K1,id,B11_K1_id.jpg,B11_raw.jpg,Tungro,Tungro,0.558,True,
+B11,B,K2,id,B11_K2_id.jpg,B11_raw.jpg,Tungro,Tungro,0.558,True,
+B11,B,K3,id,B11_K3_id.jpg,B11_raw.jpg,Tungro,Tungro,0.558,True,AI melihat warna kuning hingga oranye yang dimulai dari ujung daun di bagian kiri daun.
+B12,B,K1,id,B12_K1_id.jpg,B12_raw.jpg,Tungro,Tungro,0.4,True,
+B12,B,K2,id,B12_K2_id.jpg,B12_raw.jpg,Tungro,Tungro,0.4,True,
+B12,B,K3,id,B12_K3_id.jpg,B12_raw.jpg,Tungro,Tungro,0.4,True,AI melihat warna kuning hingga oranye yang dimulai dari ujung daun di bagian tengah daun.
+C01,C,K1,id,C01_K1_id.jpg,C01_raw.jpg,Bacterial Blight,Brown Spot,0.479,False,
+C01,C,K2,id,C01_K2_id.jpg,C01_raw.jpg,Bacterial Blight,Brown Spot,0.479,False,
+C01,C,K3,id,C01_K3_id.jpg,C01_raw.jpg,Bacterial Blight,Brown Spot,0.479,False,AI melihat bercak bulat lonjong berwarna cokelat dengan tepi kekuningan di bagian tengah daun.
+C02,C,K1,id,C02_K1_id.jpg,C02_raw.jpg,Bacterial Blight,Bacterial Blight,0.47,True,
+C02,C,K2,id,C02_K2_id.jpg,C02_raw.jpg,Bacterial Blight,Bacterial Blight,0.47,True,
+C02,C,K3,id,C02_K3_id.jpg,C02_raw.jpg,Bacterial Blight,Bacterial Blight,0.47,True,AI melihat garis kuning keabuan yang memanjang dari tepi atau ujung daun di bagian tengah daun.
+C03,C,K1,id,C03_K1_id.jpg,C03_raw.jpg,Bacterial Blight,Bacterial Blight,0.465,True,
+C03,C,K2,id,C03_K2_id.jpg,C03_raw.jpg,Bacterial Blight,Bacterial Blight,0.465,True,
+C03,C,K3,id,C03_K3_id.jpg,C03_raw.jpg,Bacterial Blight,Bacterial Blight,0.465,True,AI melihat garis kuning keabuan yang memanjang dari tepi atau ujung daun di bagian tengah daun.
+C04,C,K1,id,C04_K1_id.jpg,C04_raw.jpg,Brown Spot,Brown Spot,0.575,True,
+C04,C,K2,id,C04_K2_id.jpg,C04_raw.jpg,Brown Spot,Brown Spot,0.575,True,
+C04,C,K3,id,C04_K3_id.jpg,C04_raw.jpg,Brown Spot,Brown Spot,0.575,True,AI melihat bercak bulat lonjong berwarna cokelat dengan tepi kekuningan di bagian tengah daun.
+C05,C,K1,id,C05_K1_id.jpg,C05_raw.jpg,Brown Spot,Brown Spot,0.599,True,
+C05,C,K2,id,C05_K2_id.jpg,C05_raw.jpg,Brown Spot,Brown Spot,0.599,True,
+C05,C,K3,id,C05_K3_id.jpg,C05_raw.jpg,Brown Spot,Brown Spot,0.599,True,AI melihat bercak bulat lonjong berwarna cokelat dengan tepi kekuningan di bagian tengah daun.
+C06,C,K1,id,C06_K1_id.jpg,C06_raw.jpg,Brown Spot,Brown Spot,0.616,True,
+C06,C,K2,id,C06_K2_id.jpg,C06_raw.jpg,Brown Spot,Brown Spot,0.616,True,
+C06,C,K3,id,C06_K3_id.jpg,C06_raw.jpg,Brown Spot,Brown Spot,0.616,True,AI melihat bercak bulat lonjong berwarna cokelat dengan tepi kekuningan di bagian tengah daun.
+C07,C,K1,id,C07_K1_id.jpg,C07_raw.jpg,Healthy,Brown Spot,0.524,False,
+C07,C,K2,id,C07_K2_id.jpg,C07_raw.jpg,Healthy,Brown Spot,0.524,False,
+C07,C,K3,id,C07_K3_id.jpg,C07_raw.jpg,Healthy,Brown Spot,0.524,False,AI melihat bercak bulat lonjong berwarna cokelat dengan tepi kekuningan di bagian kanan daun.
+C08,C,K1,id,C08_K1_id.jpg,C08_raw.jpg,Healthy,Healthy,0.453,True,
+C08,C,K2,id,C08_K2_id.jpg,C08_raw.jpg,Healthy,Healthy,0.453,True,
+C08,C,K3,id,C08_K3_id.jpg,C08_raw.jpg,Healthy,Healthy,0.453,True,AI melihat warna hijau merata tanpa bercak di bagian atas daun.
+C09,C,K1,id,C09_K1_id.jpg,C09_raw.jpg,Healthy,Healthy,0.572,True,
+C09,C,K2,id,C09_K2_id.jpg,C09_raw.jpg,Healthy,Healthy,0.572,True,
+C09,C,K3,id,C09_K3_id.jpg,C09_raw.jpg,Healthy,Healthy,0.572,True,AI melihat warna hijau merata tanpa bercak di bagian atas kiri daun.
+C10,C,K1,id,C10_K1_id.jpg,C10_raw.jpg,Tungro,Brown Spot,0.507,False,
+C10,C,K2,id,C10_K2_id.jpg,C10_raw.jpg,Tungro,Brown Spot,0.507,False,
+C10,C,K3,id,C10_K3_id.jpg,C10_raw.jpg,Tungro,Brown Spot,0.507,False,AI melihat bercak bulat lonjong berwarna cokelat dengan tepi kekuningan di bagian tengah daun.
+C11,C,K1,id,C11_K1_id.jpg,C11_raw.jpg,Tungro,Tungro,0.582,True,
+C11,C,K2,id,C11_K2_id.jpg,C11_raw.jpg,Tungro,Tungro,0.582,True,
+C11,C,K3,id,C11_K3_id.jpg,C11_raw.jpg,Tungro,Tungro,0.582,True,AI melihat warna kuning hingga oranye yang dimulai dari ujung daun di bagian bawah kiri daun.
+C12,C,K1,id,C12_K1_id.jpg,C12_raw.jpg,Tungro,Tungro,0.418,True,
+C12,C,K2,id,C12_K2_id.jpg,C12_raw.jpg,Tungro,Tungro,0.418,True,
+C12,C,K3,id,C12_K3_id.jpg,C12_raw.jpg,Tungro,Tungro,0.418,True,AI melihat warna kuning hingga oranye yang dimulai dari ujung daun di bagian atas daun.
+P01,P,K1,id,P01_K1_id.jpg,P01_raw.jpg,Bacterial Blight,Bacterial Blight,0.586,True,
+P02,P,K1,id,P02_K1_id.jpg,P02_raw.jpg,Healthy,Healthy,0.471,True,

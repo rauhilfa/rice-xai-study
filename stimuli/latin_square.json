@@ -1,0 +1,104 @@
+[
+  {
+    "group": "G1",
+    "blocks": [
+      {
+        "condition": "K1",
+        "set": "A"
+      },
+      {
+        "condition": "K2",
+        "set": "B"
+      },
+      {
+        "condition": "K3",
+        "set": "C"
+      }
+    ]
+  },
+  {
+    "group": "G2",
+    "blocks": [
+      {
+        "condition": "K2",
+        "set": "C"
+      },
+      {
+        "condition": "K3",
+        "set": "A"
+      },
+      {
+        "condition": "K1",
+        "set": "B"
+      }
+    ]
+  },
+  {
+    "group": "G3",
+    "blocks": [
+      {
+        "condition": "K3",
+        "set": "B"
+      },
+      {
+        "condition": "K1",
+        "set": "C"
+      },
+      {
+        "condition": "K2",
+        "set": "A"
+      }
+    ]
+  },
+  {
+    "group": "G4",
+    "blocks": [
+      {
+        "condition": "K3",
+        "set": "C"
+      },
+      {
+        "condition": "K2",
+        "set": "B"
+      },
+      {
+        "condition": "K1",
+        "set": "A"
+      }
+    ]
+  },
+  {
+    "group": "G5",
+    "blocks": [
+      {
+        "condition": "K1",
+        "set": "B"
+      },
+      {
+        "condition": "K3",
+        "set": "A"
+      },
+      {
+        "condition": "K2",
+        "set": "C"
+      }
+    ]
+  },
+  {
+    "group": "G6",
+    "blocks": [
+      {
+        "condition": "K2",
+        "set": "A"
+      },
+      {
+        "condition": "K1",
+        "set": "C"
+      },
+      {
+        "condition": "K3",
+        "set": "B"
+      }
+    ]
+  }
+]

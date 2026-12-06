@@ -6,7 +6,7 @@ const CONFIG = {
   FALLBACK_MANIFEST: 'manifest_id.csv',
   LATIN_SQUARE: 'latin_square.json',
   REFERENCE_DIR: 'reference/',         // one example photo per class: "<Class Name>.jpg"
-  LANGUAGES: ['id', 'en'],             // add partner language code after translating texts.js
+  LANGUAGES: ['id'],                   // add 'en' after running the notebook with LANG='en' (manifest_en.csv), then partner language
   CLASSES: ['Bacterial Blight', 'Brown Spot', 'Healthy', 'Tungro'], // must match manifest 'true'/'ai_pred'
   MIN_RT_MS: 1500,                     // faster final decisions are flagged as too fast
   ATTENTION_CHECK_BLOCK: 2,            // which block (1-3) contains the attention check

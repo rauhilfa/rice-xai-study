@@ -6,9 +6,9 @@ const TEXTS = {
   langName: 'Bahasa Indonesia', next: 'Lanjut', start: 'Mulai', agree: 'Saya setuju ikut serta', disagree: 'Saya tidak setuju',
   classNames: {'Bacterial Blight':'Hawar daun bakteri','Brown Spot':'Bercak cokelat','Healthy':'Daun sehat','Tungro':'Tungro','Leaf Blast':'Blas daun'},
   consentTitle: 'Informasi penelitian dan persetujuan',
-  consentBody: `<p>Anda diundang mengikuti penelitian tentang cara orang menggunakan saran dari kecerdasan buatan (AI) untuk mengenali penyakit daun padi. Penelitian ini dilakukan oleh tim Universitas Negeri Jakarta bersama [institusi mitra].</p>
+  consentBody: `<p>Anda diundang mengikuti penelitian tentang cara orang menggunakan saran dari kecerdasan buatan (AI) untuk mengenali penyakit daun padi. Penelitian ini dilakukan oleh tim Universitas Negeri Jakarta bersama universitas mitra di luar negeri.</p>
    <p>Anda akan melihat 36 foto daun padi, menebak penyakitnya, melihat saran AI, lalu memberi keputusan akhir. Durasi sekitar 20–25 menit. Tidak ada jawaban benar atau salah yang memengaruhi Anda secara pribadi.</p>
-   <p>Partisipasi bersifat sukarela. Anda boleh berhenti kapan saja dengan menutup halaman ini. Data disimpan tanpa nama dan hanya digunakan untuk penelitian. Kontak peneliti: [nama, email].</p>`,
+   <p>Partisipasi bersifat sukarela. Anda boleh berhenti kapan saja dengan menutup halaman ini. Data disimpan tanpa nama dan hanya digunakan untuk penelitian. Kontak peneliti: Rauhil Fahmi, rauhilfahmi@unj.ac.id.</p>`,
   noConsent: 'Terima kasih. Anda tidak melanjutkan penelitian. Anda boleh menutup halaman ini.',
   demoTitle: 'Tentang Anda',
   age: 'Usia Anda', ageOpts: ['17–20','21–24','25–29','30 atau lebih'],
@@ -62,9 +62,9 @@ const TEXTS = {
   langName: 'English', next: 'Next', start: 'Start', agree: 'I agree to take part', disagree: 'I do not agree',
   classNames: {'Bacterial Blight':'Bacterial leaf blight','Brown Spot':'Brown spot','Healthy':'Healthy leaf','Tungro':'Tungro','Leaf Blast':'Leaf blast'},
   consentTitle: 'Study information and consent',
-  consentBody: `<p>You are invited to take part in a study on how people use advice from artificial intelligence (AI) to recognise rice leaf diseases. The study is run by Universitas Negeri Jakarta with [partner institution].</p>
+  consentBody: `<p>You are invited to take part in a study on how people use advice from artificial intelligence (AI) to recognise rice leaf diseases. The study is run by Universitas Negeri Jakarta with international partner universities.</p>
    <p>You will see 36 rice leaf photos, guess the condition, see the AI's suggestion, and then make a final decision. It takes about 20–25 minutes.</p>
-   <p>Participation is voluntary. You may stop at any time by closing this page. Data are stored without your name and used only for research. Contact: [name, email].</p>`,
+   <p>Participation is voluntary. You may stop at any time by closing this page. Data are stored without your name and used only for research. Contact: Rauhil Fahmi, rauhilfahmi@unj.ac.id.</p>`,
   noConsent: 'Thank you. You have chosen not to take part. You may close this page.',
   demoTitle: 'About you',
   age: 'Your age', ageOpts: ['17–20','21–24','25–29','30 or older'],

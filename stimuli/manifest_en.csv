@@ -1,0 +1,111 @@
+stim_id,set,condition,lang,file,raw_file,true,ai_pred,ai_conf,ai_correct,explanation_text
+A01,A,K1,en,A01_K1_en.jpg,A01_raw.jpg,Bacterial Blight,Brown Spot,0.608,False,
+A01,A,K2,en,A01_K2_en.jpg,A01_raw.jpg,Bacterial Blight,Brown Spot,0.608,False,
+A01,A,K3,en,A01_K3_en.jpg,A01_raw.jpg,Bacterial Blight,Brown Spot,0.608,False,The AI noticed oval brown spots with yellowish margins in the lower part of the leaf.
+A02,A,K1,en,A02_K1_en.jpg,A02_raw.jpg,Bacterial Blight,Bacterial Blight,0.453,True,
+A02,A,K2,en,A02_K2_en.jpg,A02_raw.jpg,Bacterial Blight,Bacterial Blight,0.453,True,
+A02,A,K3,en,A02_K3_en.jpg,A02_raw.jpg,Bacterial Blight,Bacterial Blight,0.453,True,The AI noticed greyish-yellow streaks extending from the leaf edge or tip in the upper-right part of the leaf.
+A03,A,K1,en,A03_K1_en.jpg,A03_raw.jpg,Bacterial Blight,Bacterial Blight,0.524,True,
+A03,A,K2,en,A03_K2_en.jpg,A03_raw.jpg,Bacterial Blight,Bacterial Blight,0.524,True,
+A03,A,K3,en,A03_K3_en.jpg,A03_raw.jpg,Bacterial Blight,Bacterial Blight,0.524,True,The AI noticed greyish-yellow streaks extending from the leaf edge or tip in the lower-right part of the leaf.
+A04,A,K1,en,A04_K1_en.jpg,A04_raw.jpg,Brown Spot,Bacterial Blight,0.412,False,
+A04,A,K2,en,A04_K2_en.jpg,A04_raw.jpg,Brown Spot,Bacterial Blight,0.412,False,
+A04,A,K3,en,A04_K3_en.jpg,A04_raw.jpg,Brown Spot,Bacterial Blight,0.412,False,The AI noticed greyish-yellow streaks extending from the leaf edge or tip in the lower-left part of the leaf.
+A05,A,K1,en,A05_K1_en.jpg,A05_raw.jpg,Brown Spot,Brown Spot,0.666,True,
+A05,A,K2,en,A05_K2_en.jpg,A05_raw.jpg,Brown Spot,Brown Spot,0.666,True,
+A05,A,K3,en,A05_K3_en.jpg,A05_raw.jpg,Brown Spot,Brown Spot,0.666,True,The AI noticed oval brown spots with yellowish margins in the left part of the leaf.
+A06,A,K1,en,A06_K1_en.jpg,A06_raw.jpg,Brown Spot,Brown Spot,0.463,True,
+A06,A,K2,en,A06_K2_en.jpg,A06_raw.jpg,Brown Spot,Brown Spot,0.463,True,
+A06,A,K3,en,A06_K3_en.jpg,A06_raw.jpg,Brown Spot,Brown Spot,0.463,True,The AI noticed oval brown spots with yellowish margins in the central part of the leaf.
+A07,A,K1,en,A07_K1_en.jpg,A07_raw.jpg,Healthy,Bacterial Blight,0.561,False,
+A07,A,K2,en,A07_K2_en.jpg,A07_raw.jpg,Healthy,Bacterial Blight,0.561,False,
+A07,A,K3,en,A07_K3_en.jpg,A07_raw.jpg,Healthy,Bacterial Blight,0.561,False,The AI noticed greyish-yellow streaks extending from the leaf edge or tip in the lower part of the leaf.
+A08,A,K1,en,A08_K1_en.jpg,A08_raw.jpg,Healthy,Healthy,0.511,True,
+A08,A,K2,en,A08_K2_en.jpg,A08_raw.jpg,Healthy,Healthy,0.511,True,
+A08,A,K3,en,A08_K3_en.jpg,A08_raw.jpg,Healthy,Healthy,0.511,True,The AI noticed uniform green colour without spots in the upper part of the leaf.
+A09,A,K1,en,A09_K1_en.jpg,A09_raw.jpg,Healthy,Healthy,0.632,True,
+A09,A,K2,en,A09_K2_en.jpg,A09_raw.jpg,Healthy,Healthy,0.632,True,
+A09,A,K3,en,A09_K3_en.jpg,A09_raw.jpg,Healthy,Healthy,0.632,True,The AI noticed uniform green colour without spots in the upper part of the leaf.
+A10,A,K1,en,A10_K1_en.jpg,A10_raw.jpg,Tungro,Tungro,0.428,True,
+A10,A,K2,en,A10_K2_en.jpg,A10_raw.jpg,Tungro,Tungro,0.428,True,
+A10,A,K3,en,A10_K3_en.jpg,A10_raw.jpg,Tungro,Tungro,0.428,True,The AI noticed yellow to orange discolouration starting at the leaf tip in the right part of the leaf.
+A11,A,K1,en,A11_K1_en.jpg,A11_raw.jpg,Tungro,Tungro,0.418,True,
+A11,A,K2,en,A11_K2_en.jpg,A11_raw.jpg,Tungro,Tungro,0.418,True,
+A11,A,K3,en,A11_K3_en.jpg,A11_raw.jpg,Tungro,Tungro,0.418,True,The AI noticed yellow to orange discolouration starting at the leaf tip in the upper part of the leaf.
+A12,A,K1,en,A12_K1_en.jpg,A12_raw.jpg,Tungro,Tungro,0.415,True,
+A12,A,K2,en,A12_K2_en.jpg,A12_raw.jpg,Tungro,Tungro,0.415,True,
+A12,A,K3,en,A12_K3_en.jpg,A12_raw.jpg,Tungro,Tungro,0.415,True,The AI noticed yellow to orange discolouration starting at the leaf tip in the right part of the leaf.
+B01,B,K1,en,B01_K1_en.jpg,B01_raw.jpg,Bacterial Blight,Tungro,0.494,False,
+B01,B,K2,en,B01_K2_en.jpg,B01_raw.jpg,Bacterial Blight,Tungro,0.494,False,
+B01,B,K3,en,B01_K3_en.jpg,B01_raw.jpg,Bacterial Blight,Tungro,0.494,False,The AI noticed yellow to orange discolouration starting at the leaf tip in the central part of the leaf.
+B02,B,K1,en,B02_K1_en.jpg,B02_raw.jpg,Bacterial Blight,Bacterial Blight,0.476,True,
+B02,B,K2,en,B02_K2_en.jpg,B02_raw.jpg,Bacterial Blight,Bacterial Blight,0.476,True,
+B02,B,K3,en,B02_K3_en.jpg,B02_raw.jpg,Bacterial Blight,Bacterial Blight,0.476,True,The AI noticed greyish-yellow streaks extending from the leaf edge or tip in the lower part of the leaf.
+B03,B,K1,en,B03_K1_en.jpg,B03_raw.jpg,Bacterial Blight,Bacterial Blight,0.563,True,
+B03,B,K2,en,B03_K2_en.jpg,B03_raw.jpg,Bacterial Blight,Bacterial Blight,0.563,True,
+B03,B,K3,en,B03_K3_en.jpg,B03_raw.jpg,Bacterial Blight,Bacterial Blight,0.563,True,The AI noticed greyish-yellow streaks extending from the leaf edge or tip in the left part of the leaf.
+B04,B,K1,en,B04_K1_en.jpg,B04_raw.jpg,Brown Spot,Bacterial Blight,0.421,False,
+B04,B,K2,en,B04_K2_en.jpg,B04_raw.jpg,Brown Spot,Bacterial Blight,0.421,False,
+B04,B,K3,en,B04_K3_en.jpg,B04_raw.jpg,Brown Spot,Bacterial Blight,0.421,False,The AI noticed greyish-yellow streaks extending from the leaf edge or tip in the central part of the leaf.
+B05,B,K1,en,B05_K1_en.jpg,B05_raw.jpg,Brown Spot,Brown Spot,0.604,True,
+B05,B,K2,en,B05_K2_en.jpg,B05_raw.jpg,Brown Spot,Brown Spot,0.604,True,
+B05,B,K3,en,B05_K3_en.jpg,B05_raw.jpg,Brown Spot,Brown Spot,0.604,True,The AI noticed oval brown spots with yellowish margins in the upper part of the leaf.
+B06,B,K1,en,B06_K1_en.jpg,B06_raw.jpg,Brown Spot,Brown Spot,0.514,True,
+B06,B,K2,en,B06_K2_en.jpg,B06_raw.jpg,Brown Spot,Brown Spot,0.514,True,
+B06,B,K3,en,B06_K3_en.jpg,B06_raw.jpg,Brown Spot,Brown Spot,0.514,True,The AI noticed oval brown spots with yellowish margins in the lower part of the leaf.
+B07,B,K1,en,B07_K1_en.jpg,B07_raw.jpg,Healthy,Healthy,0.453,True,
+B07,B,K2,en,B07_K2_en.jpg,B07_raw.jpg,Healthy,Healthy,0.453,True,
+B07,B,K3,en,B07_K3_en.jpg,B07_raw.jpg,Healthy,Healthy,0.453,True,The AI noticed uniform green colour without spots in the lower-left part of the leaf.
+B08,B,K1,en,B08_K1_en.jpg,B08_raw.jpg,Healthy,Healthy,0.527,True,
+B08,B,K2,en,B08_K2_en.jpg,B08_raw.jpg,Healthy,Healthy,0.527,True,
+B08,B,K3,en,B08_K3_en.jpg,B08_raw.jpg,Healthy,Healthy,0.527,True,The AI noticed uniform green colour without spots in the upper part of the leaf.
+B09,B,K1,en,B09_K1_en.jpg,B09_raw.jpg,Healthy,Healthy,0.584,True,
+B09,B,K2,en,B09_K2_en.jpg,B09_raw.jpg,Healthy,Healthy,0.584,True,
+B09,B,K3,en,B09_K3_en.jpg,B09_raw.jpg,Healthy,Healthy,0.584,True,The AI noticed uniform green colour without spots in the upper part of the leaf.
+B10,B,K1,en,B10_K1_en.jpg,B10_raw.jpg,Tungro,Bacterial Blight,0.707,False,
+B10,B,K2,en,B10_K2_en.jpg,B10_raw.jpg,Tungro,Bacterial Blight,0.707,False,
+B10,B,K3,en,B10_K3_en.jpg,B10_raw.jpg,Tungro,Bacterial Blight,0.707,False,The AI noticed greyish-yellow streaks extending from the leaf edge or tip in the lower part of the leaf.
+B11,B,K1,en,B11_K1_en.jpg,B11_raw.jpg,Tungro,Tungro,0.558,True,
+B11,B,K2,en,B11_K2_en.jpg,B11_raw.jpg,Tungro,Tungro,0.558,True,
+B11,B,K3,en,B11_K3_en.jpg,B11_raw.jpg,Tungro,Tungro,0.558,True,The AI noticed yellow to orange discolouration starting at the leaf tip in the left part of the leaf.
+B12,B,K1,en,B12_K1_en.jpg,B12_raw.jpg,Tungro,Tungro,0.4,True,
+B12,B,K2,en,B12_K2_en.jpg,B12_raw.jpg,Tungro,Tungro,0.4,True,
+B12,B,K3,en,B12_K3_en.jpg,B12_raw.jpg,Tungro,Tungro,0.4,True,The AI noticed yellow to orange discolouration starting at the leaf tip in the central part of the leaf.
+C01,C,K1,en,C01_K1_en.jpg,C01_raw.jpg,Bacterial Blight,Brown Spot,0.479,False,
+C01,C,K2,en,C01_K2_en.jpg,C01_raw.jpg,Bacterial Blight,Brown Spot,0.479,False,
+C01,C,K3,en,C01_K3_en.jpg,C01_raw.jpg,Bacterial Blight,Brown Spot,0.479,False,The AI noticed oval brown spots with yellowish margins in the central part of the leaf.
+C02,C,K1,en,C02_K1_en.jpg,C02_raw.jpg,Bacterial Blight,Bacterial Blight,0.47,True,
+C02,C,K2,en,C02_K2_en.jpg,C02_raw.jpg,Bacterial Blight,Bacterial Blight,0.47,True,
+C02,C,K3,en,C02_K3_en.jpg,C02_raw.jpg,Bacterial Blight,Bacterial Blight,0.47,True,The AI noticed greyish-yellow streaks extending from the leaf edge or tip in the central part of the leaf.
+C03,C,K1,en,C03_K1_en.jpg,C03_raw.jpg,Bacterial Blight,Bacterial Blight,0.465,True,
+C03,C,K2,en,C03_K2_en.jpg,C03_raw.jpg,Bacterial Blight,Bacterial Blight,0.465,True,
+C03,C,K3,en,C03_K3_en.jpg,C03_raw.jpg,Bacterial Blight,Bacterial Blight,0.465,True,The AI noticed greyish-yellow streaks extending from the leaf edge or tip in the central part of the leaf.
+C04,C,K1,en,C04_K1_en.jpg,C04_raw.jpg,Brown Spot,Brown Spot,0.575,True,
+C04,C,K2,en,C04_K2_en.jpg,C04_raw.jpg,Brown Spot,Brown Spot,0.575,True,
+C04,C,K3,en,C04_K3_en.jpg,C04_raw.jpg,Brown Spot,Brown Spot,0.575,True,The AI noticed oval brown spots with yellowish margins in the central part of the leaf.
+C05,C,K1,en,C05_K1_en.jpg,C05_raw.jpg,Brown Spot,Brown Spot,0.599,True,
+C05,C,K2,en,C05_K2_en.jpg,C05_raw.jpg,Brown Spot,Brown Spot,0.599,True,
+C05,C,K3,en,C05_K3_en.jpg,C05_raw.jpg,Brown Spot,Brown Spot,0.599,True,The AI noticed oval brown spots with yellowish margins in the central part of the leaf.
+C06,C,K1,en,C06_K1_en.jpg,C06_raw.jpg,Brown Spot,Brown Spot,0.616,True,
+C06,C,K2,en,C06_K2_en.jpg,C06_raw.jpg,Brown Spot,Brown Spot,0.616,True,
+C06,C,K3,en,C06_K3_en.jpg,C06_raw.jpg,Brown Spot,Brown Spot,0.616,True,The AI noticed oval brown spots with yellowish margins in the central part of the leaf.
+C07,C,K1,en,C07_K1_en.jpg,C07_raw.jpg,Healthy,Brown Spot,0.524,False,
+C07,C,K2,en,C07_K2_en.jpg,C07_raw.jpg,Healthy,Brown Spot,0.524,False,
+C07,C,K3,en,C07_K3_en.jpg,C07_raw.jpg,Healthy,Brown Spot,0.524,False,The AI noticed oval brown spots with yellowish margins in the right part of the leaf.
+C08,C,K1,en,C08_K1_en.jpg,C08_raw.jpg,Healthy,Healthy,0.453,True,
+C08,C,K2,en,C08_K2_en.jpg,C08_raw.jpg,Healthy,Healthy,0.453,True,
+C08,C,K3,en,C08_K3_en.jpg,C08_raw.jpg,Healthy,Healthy,0.453,True,The AI noticed uniform green colour without spots in the upper part of the leaf.
+C09,C,K1,en,C09_K1_en.jpg,C09_raw.jpg,Healthy,Healthy,0.572,True,
+C09,C,K2,en,C09_K2_en.jpg,C09_raw.jpg,Healthy,Healthy,0.572,True,
+C09,C,K3,en,C09_K3_en.jpg,C09_raw.jpg,Healthy,Healthy,0.572,True,The AI noticed uniform green colour without spots in the upper-left part of the leaf.
+C10,C,K1,en,C10_K1_en.jpg,C10_raw.jpg,Tungro,Brown Spot,0.507,False,
+C10,C,K2,en,C10_K2_en.jpg,C10_raw.jpg,Tungro,Brown Spot,0.507,False,
+C10,C,K3,en,C10_K3_en.jpg,C10_raw.jpg,Tungro,Brown Spot,0.507,False,The AI noticed oval brown spots with yellowish margins in the central part of the leaf.
+C11,C,K1,en,C11_K1_en.jpg,C11_raw.jpg,Tungro,Tungro,0.582,True,
+C11,C,K2,en,C11_K2_en.jpg,C11_raw.jpg,Tungro,Tungro,0.582,True,
+C11,C,K3,en,C11_K3_en.jpg,C11_raw.jpg,Tungro,Tungro,0.582,True,The AI noticed yellow to orange discolouration starting at the leaf tip in the lower-left part of the leaf.
+C12,C,K1,en,C12_K1_en.jpg,C12_raw.jpg,Tungro,Tungro,0.418,True,
+C12,C,K2,en,C12_K2_en.jpg,C12_raw.jpg,Tungro,Tungro,0.418,True,
+C12,C,K3,en,C12_K3_en.jpg,C12_raw.jpg,Tungro,Tungro,0.418,True,The AI noticed yellow to orange discolouration starting at the leaf tip in the upper part of the leaf.
+P01,P,K1,en,P01_K1_en.jpg,P01_raw.jpg,Bacterial Blight,Bacterial Blight,0.586,True,
+P02,P,K1,en,P02_K1_en.jpg,P02_raw.jpg,Healthy,Healthy,0.471,True,
